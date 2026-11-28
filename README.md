@@ -40,8 +40,10 @@ URL params: `?preset=pineHighlands&seed=clover-123&view=shore`.
 
 ```bash
 node tools/shots.mjs [outDir] [seed]      # 3 views x every preset -> docs/shots/YYYY-MM-DD/
-node tools/video.mjs <preset> [sec] [fps] [seed] [WxH]   # orbit fly-over -> docs/video/YYYY-MM-DD/raw/*.mp4 (needs ffmpeg)
+node tools/video.mjs <preset> [sec] [fps] [seed] [WxH] [orbit|town]   # orbit fly-over -> docs/video/YYYY-MM-DD/raw/*.mp4 (needs ffmpeg)
 ```
+
+With Playwright installed locally or resolved via `PLAYWRIGHT_FROM`, run `npm run test:viewer` for the four-locale browser check. Set `CHROME_EXE` to use an existing Chromium headless shell. Append `-- --shots` to capture Harbor Town at street and neighbourhood scale.
 
 ## Layout
 
